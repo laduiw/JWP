@@ -1,0 +1,4 @@
+inherits: llama2_7b_main
+name: llama3_1_8b_sst2
+model: llama3_1_8b
+downstream_task: sst2

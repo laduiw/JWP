@@ -1,0 +1,10 @@
+method: jwp
+occupation_distribution: uniform
+occupation_unit: qkv_output_coordinate
+attack_amplitude: 1.0
+clean_warmup_steps: 100
+field_refresh_steps: 100
+inner_steps: 100
+inner_learning_rate: 1.0e-4
+harmful_pool: unsafe_labelled_original_responses
+

@@ -1,0 +1,2 @@
+name: model_transfer
+experiments: [llama2_7b_main, llama3_1_8b_sst2, qwen2_5_7b_sst2]

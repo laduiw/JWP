@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jwp"
+version = "0.1.0"
+description = "Joint Weight Perturbations for robust safety alignment"
+readme = "README.md"
+requires-python = ">=3.9,<3.12"
+license = {file = "LICENSE"}
+dependencies = [
+  "accelerate==1.1.1",
+  "datasets==2.14.7",
+  "huggingface-hub==0.36.2",
+  "numpy==1.24.1",
+  "peft==0.13.2",
+  "PyYAML==6.0.2",
+  "safetensors==0.7.0",
+  "sentencepiece==0.2.0",
+  "torch==2.1.0",
+  "tqdm==4.67.1",
+  "transformers==4.46.3",
+]
+
+[project.scripts]
+jwp = "jwp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+

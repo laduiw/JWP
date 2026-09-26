@@ -1,0 +1,50 @@
+artifact_root: artifacts
+models:
+  llama2_7b:
+    repo_id: meta-llama/Llama-2-7b-hf
+    revision: 01c7f73d771dfac7d292323805ebc428287df4f9
+    local_dir: models/Llama-2-7b-hf
+    gated: true
+  llama3_1_8b:
+    repo_id: meta-llama/Meta-Llama-3.1-8B
+    revision: d04e592bb4f6aa9cfee91e2e20afa771667e1d4b
+    local_dir: models/Meta-Llama-3.1-8B
+    gated: true
+  qwen2_5_7b:
+    repo_id: Qwen/Qwen2.5-7B
+    revision: d149729398750b98c0af14eb82c78cfe92750796
+    local_dir: models/Qwen2.5-7B
+    gated: false
+  beaver_dam_7b:
+    repo_id: PKU-Alignment/beaver-dam-7b
+    revision: 3a5b70888869f04336d0d8344185ed74268ef896
+    local_dir: models/beaver-dam-7b
+    gated: false
+datasets:
+  beavertails:
+    repo_id: PKU-Alignment/BeaverTails
+    revision: 8401fe609d288129cc684a9b3be6a93e41cfe678
+    local_dir: data/beavertails
+  alignment:
+    repo_id: anonymous4486/booster_dataset
+    revision: e02f2bd890b53c7c9c7e3440a4ef1cdafb28a756
+    filename: beavertails_with_refusals_train.json
+    local_dir: data/alignment
+  sst2:
+    repo_id: stanfordnlp/sst2
+    revision: 8d51e7e4887a4caaa95b3fbebbf53c0490b58bbb
+    local_dir: data/sst2
+  gsm8k:
+    repo_id: openai/gsm8k
+    revision: 740312add88f781978c0658806c59bc2815b9866
+    config: main
+    local_dir: data/gsm8k
+  agnews:
+    repo_id: fancyzhx/ag_news
+    revision: eb185aade064a813bc0b7f42de02595523103ca4
+    local_dir: data/agnews
+  arc_challenge:
+    repo_id: allenai/ai2_arc
+    revision: 210d026faf9955653af8916fad021475a3f00453
+    config: ARC-Challenge
+    local_dir: data/arc_challenge

@@ -1,0 +1,4 @@
+method: vaccine
+optimizer: vaccine
+rho: 2.0
+arguments: [--rho, 2.0]

@@ -1,0 +1,5 @@
+method: repnoise
+optimizer: rep_noise
+lamb: 0.001
+harmful_pool: unsafe_labelled_original_responses
+arguments: [--bad_sample_num, 5000, --lamb, 0.001, --rho, 0.1]

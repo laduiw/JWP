@@ -1,0 +1,4 @@
+inherits: llama2_7b_main
+name: llama2_7b_gsm8k
+model: llama2_7b
+downstream_task: gsm8k

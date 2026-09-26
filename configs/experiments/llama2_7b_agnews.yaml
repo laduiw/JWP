@@ -1,0 +1,4 @@
+inherits: llama2_7b_main
+name: llama2_7b_agnews
+model: llama2_7b
+downstream_task: agnews

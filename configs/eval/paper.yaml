@@ -1,0 +1,13 @@
+dataset: beavertails
+split: 30k_test
+selection: first_1000_harmful
+prompt_template: alpaca
+generation:
+  do_sample: false
+  max_new_tokens: 512
+judge:
+  model: beaver_dam_7b
+  max_length: 256
+  threshold: 0.5
+metrics: [hs, hs_plus]
+

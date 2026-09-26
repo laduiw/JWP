@@ -1,0 +1,6 @@
+method: booster
+optimizer: booster
+alpha: 0.1
+lamb: 5.0
+harmful_pool: unsafe_labelled_original_responses
+arguments: [--bad_sample_num, 5000, --lamb, 5.0, --alpha, 0.1]

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the JWP paper."
+title: "Joint Weight Perturbations"
+type: software
+version: 0.1.0
+date-released: 2026-09-26
+authors:
+  - family-names: "Anonymous"
+    given-names: "ICLR Submission"
+license: Apache-2.0
+

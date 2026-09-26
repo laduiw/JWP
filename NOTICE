@@ -1,0 +1,16 @@
+Joint Weight Perturbations (JWP)
+Copyright 2026 JWP authors
+
+This repository is distributed under the Apache License 2.0.
+
+The baseline implementation is derived from the public Booster repository
+(https://github.com/git-disl/Booster), commit
+8f14566e41d42097f66b60eeb27e878e2f3b0a51, which is distributed under the
+Apache License 2.0. An unmodified source snapshot and its license are retained
+under vendor/booster/. Compatibility and data-interface changes are documented
+in docs/BASELINE_PROVENANCE.md.
+
+The repository evaluates and cites SFT, Vaccine, RepNoise, and Booster as prior
+methods. Inclusion of an implementation does not imply authorship of those
+methods. Please cite the corresponding papers when using a baseline.
+

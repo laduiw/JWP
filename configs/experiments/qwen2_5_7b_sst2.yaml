@@ -1,0 +1,4 @@
+inherits: llama2_7b_main
+name: qwen2_5_7b_sst2
+model: qwen2_5_7b
+downstream_task: sst2
